@@ -1,0 +1,23 @@
+<form [formGroup]="libroForm" (ngSubmit)="onSubmit()" novalidate>
+  <div>
+    <label>Título</label>
+    <input formControlName="titulo" />
+  </div>
+
+  <div>
+    <label>Autor</label>
+    <input formControlName="autor" />
+  </div>
+
+  <div>
+    <label>Año</label>
+    <input type="number" formControlName="anio" />
+  </div>
+
+  <div>
+    <label>Precio</label>
+    <input type="number" formControlName="precio" step="0.01" />
+  </div>
+
+  <button type="submit">Agregar Libro</button>
+</form>
